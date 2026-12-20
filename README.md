@@ -68,6 +68,10 @@ Ideas adapted from earlier work on delegation, credited with thanks:
 - [amelnagdy/delegate-skills](https://github.com/amelnagdy/delegate-skills): separation of duties, the orchestrator lands the change
 - [jbaruch/sub-agent-delegation](https://tessl.io/registry/jbaruch/sub-agent-delegation): workers don't inherit skills, so name them explicitly
 
+## Privacy
+
+This plugin is instructions only. It collects, stores and sends no data, makes no network calls of its own, and includes no MCP servers, hooks or scripts. Any files, repositories or apps a delegated task touches are accessed by your assistant's own tools, under your existing permissions and your provider's privacy terms (Anthropic for Claude, OpenAI for ChatGPT).
+
 ## License
 
 MIT
