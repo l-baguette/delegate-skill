@@ -54,7 +54,7 @@ Don't read the material yourself. Cheap confirmations are fine (a folder listing
 **Also carry:**
 
 - **Locations**: project folders, remote and branch, files, documents, links, spreadsheets, connected apps, earlier workers' output files.
-- **How to check the work**: the project's own test, lint, type-check and build steps as the project names them, or, for non-code work, what a correct result looks like.
+- **How to check the work**: the project's own test, lint and type-check steps as the project names them, or, for non-code work, what a correct result looks like.
 - **Decisions made in this conversation**: chosen and rejected approaches with the reason, names, formats, numbers, explicit "don't"s. This is the most valuable thing you carry.
 - **Standing rules** from the user: drafts only, never send; keep their wording or voice; files not to touch; which model workers should use.
 - **Work not to overwrite**: unsaved or uncommitted changes, open drafts.

@@ -90,7 +90,7 @@ Swap these into the core template's goal, verify and report sections.
 
 **Code**
 - Goal: the behaviour change, observable (a test passes, the tool prints X, the page shows Y).
-- Verify: the project's own test, lint, type and build checks, limited to the affected package; for a bug, the reproduction fails before and passes after; any output another system reads stays identical unless the change is to that output.
+- Verify: the project's own test, lint and type checks, limited to the affected part; for a bug, the reproduction fails before and passes after; any output another system reads stays identical unless the change is to that output.
 - Report: changed files, the checks with their key results, and the starting branch or version.
 
 **Data and analysis**

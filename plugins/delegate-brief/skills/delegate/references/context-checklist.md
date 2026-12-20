@@ -36,7 +36,7 @@ For every input, check the worker can actually reach it:
 | Files in the shared workspace or a connected folder | Usually yes, by location | No: give a link, or ask the user to attach |
 | Files the user attached to the main chat | Often not: pass their workspace location if they have one | No: copy in short ones word for word; ask the user to attach longer ones |
 | Files only on the user's own computer | Only if this session can reach that computer | No: the user attaches them, or the work moves to that computer |
-| A project hosted online | By location, or fetched from its link | Its link plus the branch |
+| A project hosted online | By location | Its link plus the branch |
 | Connected apps (drive, mail, notes, team chat) | Usually yes, if connected | Only if connected in that app too |
 | Web pages | Yes, by link | Yes, by link |
 | Something said only in this conversation | No: write it into the brief | No: write it into the brief |
@@ -46,8 +46,8 @@ If an input can't reach the worker by any route, tell the user instead of starti
 ## 3. Code
 
 - Project root, where it's hosted, the current branch, and the branch or working copy the worker should use.
-- Language and toolchain, as the project itself describes them.
-- The project's own check steps (tests, linting, type checks, formatting, build) as the project defines them. Name them; don't invent them.
+- The language the project is written in.
+- The project's own check steps (tests, linting, type checks, formatting) as the project defines them. Name them; don't invent them.
 - The project's own notes for AI helpers, if it keeps any, and its contributing guide.
 - Maps: a graphify graph, vault notes, a docs folder, decision records, architecture diagrams, an ownership file.
   - **graphify**: if a graph exists, give the worker one or two starting questions phrased around the task (for example "how is X computed", an explanation of one class, who uses one function, an outline of one file), so it starts at the right place instead of reading the whole report. If graphify's tools aren't available, the report and graph file still work as plain files. If a lookup finds no matching item, fall back to a text search.
@@ -55,12 +55,12 @@ If an input can't reach the worker by any route, tell the user instead of starti
   - **Obsidian vault**: name the starting notes (an index note if there is one) and the search to run: Obsidian's own search when it's available and the app is open, otherwise a plain text search over the vault folder. Then read only the matches, following links one step. A note's properties (status, tags) often show which notes matter without reading their bodies.
 - Files likely involved, and areas off limits (generated or bundled code, third-party code, data changes already applied).
 - Contracts that must not break: public interfaces, file formats, output column names, command options, data structures, anything another system reads.
-- What the checks need in order to run: test fixtures, sample data, and any outside service the project relies on.
+- What the checks rely on: sample data and any outside service the project uses.
 - For a bug: the error text, steps to reproduce, the expected behaviour, and what's been tried. Ask for a failing test or reproduction before the fix.
 
 ## 4. Project shapes
 
-- **Many packages in one project**: name the package folder and its own checks; tell the worker to run that package's checks, not the whole project's, unless the change spans packages.
+- **Several parts in one project**: name the part's folder and its own checks; tell the worker to run that part's checks, not the whole project's, unless the change spans parts.
 - **Several projects**: list each one with its location and role, and say which ones the worker may edit.
 - **Unsaved or uncommitted changes**: say so. The worker must not discard, revert or reformat them. Prefer a separate working copy or branch.
 - **No version history**: say so. Tell the worker to keep a copy of any file it will rewrite heavily, or to list its exact edits in the report, since there's no history to compare against.
@@ -124,4 +124,4 @@ If an input can't reach the worker by any route, tell the user instead of starti
 
 - The design system to use, plus reference screens or screenshots.
 - Screen sizes or devices to check, and accessibility requirements.
-- Check by looking: render it at each target size, not just "it builds".
+- Check by looking: render it at each target size, not just "it compiles".
