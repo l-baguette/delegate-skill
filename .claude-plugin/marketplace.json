@@ -1,0 +1,13 @@
+{
+  "name": "delegate-brief",
+  "owner": {
+    "name": "Vedant Sacheendran"
+  },
+  "plugins": [
+    {
+      "name": "delegate-brief",
+      "source": "./",
+      "description": "Hand the task you just described to a fresh worker agent with a tight, self-contained brief."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "delegate-brief",
+  "version": "1.1.0",
+  "description": "Hand the task you just described to a fresh worker agent with a tight, self-contained brief. Keeps the main chat clean; works in Claude and ChatGPT/Codex.",
+  "author": {
+    "name": "Vedant Sacheendran"
+  },
+  "license": "MIT",
+  "keywords": [
+    "subagent",
+    "delegation",
+    "handoff",
+    "context",
+    "orchestration"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
